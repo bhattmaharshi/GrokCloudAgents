@@ -1,0 +1,14 @@
+{
+  "name": "Grok Cloud Agents",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "npm run dev"
+    }
+  ],
+  "ports": [
+    { "name": "client", "port": 5173 },
+    { "name": "api", "port": 5177 }
+  ]
+}
